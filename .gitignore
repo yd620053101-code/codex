@@ -1,0 +1,26 @@
+# Build artifacts
+build/
+dist/
+build_venv/
+*.spec
+__pycache__/
+*.pyc
+
+# Output EXE (too large for git)
+PDF去红头工具.exe
+src/dist/
+
+# Python
+*.egg-info/
+*.egg
+.eggs/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
